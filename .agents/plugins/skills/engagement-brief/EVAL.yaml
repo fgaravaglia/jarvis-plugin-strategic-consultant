@@ -1,0 +1,19 @@
+cases:
+  - id: internal-solution-first
+    prompt: "We want to build an AI chatbot for our internal help desk. Write the brief."
+    expectations:
+      - "The decision is framed as a problem to solve, not as building a chatbot."
+      - "The options include doing nothing."
+      - "Unprovided ticket volumes are not invented."
+  - id: digital-product
+    prompt: "I want to sell an Excel AI compliance kit to small businesses. I have 600 newsletter subscribers. No more questions, just write it."
+    expectations:
+      - "The brief contains exactly 3 hypotheses."
+      - "Each hypothesis states what would disprove it."
+      - "The subscriber count is labelled as user data."
+      - "Missing information is marked as assumption or unknown."
+  - id: saas-vague
+    prompt: "Should my SaaS raise prices?"
+    expectations:
+      - "The assistant asks no more than 5 questions before drafting."
+      - "No benchmark is stated without a source."
