@@ -1,0 +1,42 @@
+{
+    "unit": "EUR per year",
+    "threshold": 50000,
+    "tam": [
+        {
+            "name": "target companies",
+            "low": 8000,
+            "base": 10000,
+            "high": 12000,
+            "label": "[ASSUMPTION]"
+        },
+        {
+            "name": "annual price",
+            "low": 200,
+            "base": 300,
+            "high": 400,
+            "label": "[ASSUMPTION]"
+        }
+    ],
+    "sam": [
+        {
+            "name": "reachable share",
+            "low": 0.2,
+            "base": 0.3,
+            "high": 0.4,
+            "label": "[ASSUMPTION]"
+        }
+    ],
+    "som": [
+        {
+            "name": "win rate",
+            "low": 0.02,
+            "base": 0.05,
+            "high": 0.08,
+            "label": "[ASSUMPTION]"
+        }
+    ],
+    "top_down_sam": {
+        "value": 1500000,
+        "label": "[ESTIMATE: example only]"
+    }
+}

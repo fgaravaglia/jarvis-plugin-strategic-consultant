@@ -1,0 +1,9 @@
+{
+    "name": "strategic-consultant",
+    "version": "0.2.0",
+    "description": "Strategy consulting skills with an Enterprise Architect's reality check",
+    "author": {
+        "name": "Francesco Garavaglia"
+    },
+    "license": "Apache-2.0"
+}

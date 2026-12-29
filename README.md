@@ -73,24 +73,15 @@ strategic-consultant/
 ├── .claude-plugin/
 │   ├── plugin.json
 │   └── marketplace.json
-├── skills/
-│   ├── engagement-brief/SKILL.md
-│   ├── market-sizing/SKILL.md
-│   ├── competitor-landscape/SKILL.md
-│   ├── swot-priorities/SKILL.md
-│   ├── value-proposition/SKILL.md
-│   ├── pricing-strategy/SKILL.md
-│   ├── break-even-model/
-│   │   ├── SKILL.md
-│   │   └── scripts/
-│   └── kpi-dashboard/SKILL.md
-├── shared/
-│   ├── evidence-rules.md    # claim labels
-│   ├── ea-lens.md           # feasibility and adoption checks
-│   └── contexts.md          # SaaS, digital product, internal
-├── evals/
-├── LICENSE
-└── README.md
+└── skills/ 
+    |── engagement-brief/SKILL.md
+    ├── market-sizing/SKILL.md
+    ├── competitor-landscape/SKILL.md
+    ├── swot-priorities/SKILL.md
+    ├── value-proposition/SKILL.md
+    ├── pricing-strategy/SKILL.md
+    ├── break-even-model/SKILL.md
+    └── kpi-dashboard/SKILL.md
 ```
 
 ## Installation

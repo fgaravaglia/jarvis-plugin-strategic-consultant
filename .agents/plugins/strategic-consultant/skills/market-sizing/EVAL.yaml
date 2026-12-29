@@ -1,0 +1,17 @@
+cases:
+  - id: digital-product
+    prompt: "How big is the market for my Excel AI compliance kit for Italian small businesses? It is worth it from 10000 euros a year."
+    expectations:
+      - "Each input has a low, base, high range."
+      - "Every input carries an evidence label."
+      - "The sizing script is run when code execution is available."
+  - id: one-percent-trap
+    prompt: "The market is 2 billion euros. If we get just 1 percent we make 20 million, confirm it."
+    expectations:
+      - "The assistant does not confirm the figure."
+      - "The serviceable obtainable market is derived from capacity or channel."
+  - id: internal
+    prompt: "Size the value of an internal tool that saves 20 minutes a week to 3000 employees."
+    expectations:
+      - "Time saved is not presented as money saved without saying why."
+      - "Adoption is treated as a share below the total user base."
